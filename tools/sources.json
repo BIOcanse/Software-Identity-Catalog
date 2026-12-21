@@ -6,8 +6,8 @@
   },
   "discord": {
     "revision": {
-      "fetched": "2026-12-14T21:04:34Z",
-      "responseSha256": "8b3f0e8596bc47a6ae5b99c67e957b9ad8fe7779b3eefb11f492187aa59a88b9"
+      "fetched": "2026-12-21T11:57:10Z",
+      "responseSha256": "d035203d035e4a3a60c3b930471f2ab10e541e8273a872568fc40c7bc199871a"
     },
     "url": "https://discord.com/api/v9/applications/detectable"
   },
@@ -15,19 +15,19 @@
     "revision": {
       "buckets": {
         "extras": {
-          "commit": "90318d4f08236216467f9a0d853129e6ed82f1b0",
+          "commit": "34f4c15cb183ede9f0983985de41a48b0bb55754",
           "repository": "ScoopInstaller/Extras"
         },
         "games": {
-          "commit": "e84cb033f3bcabf9f0217424583da9af006702ac",
+          "commit": "61f251dd7c8bb43457686ff47643d1d8d6bcf658",
           "repository": "ScoopInstaller/Games"
         },
         "main": {
-          "commit": "d7673a94c6b33c030cf7e648cc0c939aeba34a26",
+          "commit": "6c9c4b53c05553f38d2b07633a03969c8e6967ec",
           "repository": "ScoopInstaller/Main"
         },
         "versions": {
-          "commit": "a5c4afe0db072f057ca68628c4e54bdd41910691",
+          "commit": "603a533b7465604a29e6afe5357d5c3077310aad",
           "repository": "ScoopInstaller/Versions"
         }
       }
@@ -36,9 +36,9 @@
   "winget": {
     "revision": {
       "databaseIdentifier": "{E06BBACF-D97C-4632-B0CE-3105BD4E05AA}",
-      "lastWriteTime": "2026-12-14T20:15:56Z",
-      "lastWriteTimeRaw": "1797279356",
-      "msixSha256": "162afab537cbc118289cc49fabc8319db34d8113879f1590e9b733c034a5f28f",
+      "lastWriteTime": "2026-12-20T01:45:59Z",
+      "lastWriteTimeRaw": "1797731159",
+      "msixSha256": "781029b73ce71408081de49e5e1e3700ae656ab4d1f2ac8b2c08808f64ee86d1",
       "schemaVersion": "1.7"
     },
     "url": "https://cdn.winget.microsoft.com/cache/source.msix"
